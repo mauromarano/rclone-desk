@@ -36,7 +36,7 @@ for filename, expected in artifacts.items():
         tf.extractall(destination, filter="data")
 PY
 
-FROM --platform=$BUILDPLATFORM golang:1.26.10-bookworm@sha256:23ce71337b726608afb1bc00986e630a05034a87a87ea1fc2cd1ae5cf33387eb AS rclone
+FROM --platform=$BUILDPLATFORM golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f AS rclone
 ARG TARGETOS
 ARG TARGETARCH
 WORKDIR /src
